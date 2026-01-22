@@ -1,0 +1,589 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
+
+body {
+    margin: 0;
+    font-family: Merriweather;
+    background-color: #1e1e1e;
+}
+
+.navbar {
+    background-color: #000000;
+    overflow: hidden;
+    height: 106px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    gap: 50px;
+}
+
+.navbar .efeite {
+  display: flex;
+  gap: 50px; /* substitui o padding */
+}
+
+.navbar a {
+    float: left;
+    display: block;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    font-size: 15px;
+    position: relative;
+}
+
+.input-barra{
+    display: flex;
+    margin-left: 50px;
+}
+
+.navbar .efeite a {
+    display: inline-block;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    font-size: 15px;
+    position: relative;
+}
+
+.navbar .efeite a:before{
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 3px;
+  bottom: 0;
+  left: 0;
+  background-color: #8B2E41;
+  visibility: hidden;
+  -webkit-transform: scaleX(0);
+  transform: scaleX(0);
+  -webkit-transition: all 0.3s ease-in-out 0s;
+  transition: all 0.3s ease-in-out 0s;
+}
+
+.navbar .efeite a:hover:before {
+  visibility: visible;
+  -webkit-transform: scaleX(1);
+  transform: scaleX(1);
+}
+
+/*.navbar a:hover {
+    background-color: #575757;
+}*/
+
+.conta{
+    background-color: #8B2E41;
+    border-radius: 20px;
+    color: white;
+    font-family: Merriweather;
+    padding: 8px 12px; /* Espaçamento interno */
+    border: none; /* Opcional, para remover borda padrão */
+    font-size: 15px; /* Ajuste conforme o seu design */
+    cursor: pointer; /* Para indicar que é clicável */
+}
+
+.glow-on-hover {
+    background-color: #8B2E41;
+    border-radius: 10px;
+    color: white;
+    font-family: Merriweather;
+    display: flex;
+    width: 55px;
+    justify-content: center;
+    border: none;
+    outline: none;
+    color: #fff;
+    cursor: pointer;
+    position: relative;
+    z-index: 0;
+    padding: 2px;
+}
+
+.glow-on-hover:before {
+    content: '';
+    background: linear-gradient(45deg, white, #8B2E41, #1e1e1e, black, #8B2E41, #1e1e1e, black, white);
+    position: absolute;
+    top: -2px;
+    left:-2px;
+    background-size: 400%;
+    z-index: -1;
+    filter: blur(5px);
+    width: calc(100% + 4px);
+    height: calc(100% + 4px);
+    animation: glowing 20s linear infinite;
+    opacity: 0;
+    transition: opacity .3s ease-in-out;
+    border-radius: 10px;
+}
+
+.glow-on-hover:active {
+    color: white
+}
+
+.glow-on-hover:active:after {
+    background: transparent;
+}
+
+.glow-on-hover:hover:before {
+    opacity: 1;
+}
+
+.glow-on-hover:after {
+    z-index: -1;
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: #8B2E41;
+    left: 0;
+    top: 0;
+    border-radius: 10px;
+}
+
+@keyframes glowing {
+    0% { background-position: 0 0; }
+    50% { background-position: 400% 0; }
+    100% { background-position: 0 0; }
+}
+
+h1 {
+    font-size: 40px;
+    color: white;
+    padding: 0px 90px;
+}
+
+.imagem_de_logo {
+    height: 64px;
+    width: 209.78px;
+}
+
+.subtitulo {
+    color: #8B2E41;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.texto {
+    color: white;
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+.artigosrecentes {
+    background-color: #000000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 1260px;
+    margin: 0 auto;
+    padding: 20px 60px;
+    gap: 40px;
+    border-radius: 10px;
+}
+
+.artigos-conteudo {
+    flex: 2;
+}
+
+.artigos-imagem {
+    display: flex;
+    align-items: center;
+    justify-content: 30px;
+    flex: 1;
+}
+
+.ted {
+    max-height: 600px;
+    height: auto;
+}
+
+.ultima-hora {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    width: 1260px;
+    margin: 0 auto;
+    padding: 20px 60px;
+    background-color: #000000;
+    border-radius: 10px;
+}
+
+.noticia-recente {
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+.ultima-conteudo-2{
+    flex: 2;
+    text-align: right;
+}
+
+.ultima-conteudo-1 {
+    flex: 2;
+    text-align: left;
+}
+
+.subtitulo-1{
+     color: #8B2E41;
+    font-size: 32px;
+    text-align: left;
+    padding: 0px -100px;
+}
+
+.subtitulo-2{
+    color: #8B2E41;
+    font-size: 32px;
+    text-align: left;
+    padding: 0px 60px;
+}
+
+.texto-1{
+    color: white;
+    font-size: 20px;
+    text-align: left;
+    padding: 0px -100px;
+}
+
+.texto-2{
+    color: white;
+    font-size: 20px;
+    text-align: left;
+    padding: 0px 60px;
+}
+
+.ultima-imagem-2{
+    flex: 1;
+    display: flex;
+    justify-content: flex-start;
+}
+
+.ultima-imagem-1 {
+    flex: 1;
+    display: flex;
+    justify-content: flex-start;
+    align-self: flex-end;
+}
+
+.monica {
+    max-height: 500px;
+    height: auto;
+    margin-top: 40px;
+}
+
+.local {
+    max-height: 500px;
+    height: auto;
+    margin-top: 40px;
+}
+
+ .search-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  input{
+    width: 150px;
+    padding: 8px;
+    font-size: 16px;
+    border-radius: 20px;
+    background-color: #1e1e1e;
+  }  
+
+  .barra-de-pesquisa {
+  position: relative;
+  width: 150px;
+}
+
+.barra-de-pesquisa input {
+  width: 100%;
+  padding: 10px 10px 10px 40px; /* espaço à esquerda para a lupa */
+  border: 1px solid #000000;
+  border-radius: 20px;
+  font-size: 14px;
+  outline: none;
+  color: white;
+}
+
+.barra-de-pesquisa .lupa {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);  
+  width: 20px;
+  height: 20px;
+  pointer-events: none; /* impede que a imagem bloqueie o clique no input */
+}
+
+.dias{
+   display: flex;
+   justify-content: flex-end; /* Alinha à direita */
+   gap: 20px; /* Espaçamento entre os links */
+   margin-top: 20px;
+   margin-right: 90px;
+}
+
+.dias a{
+    color: white;
+    display: inline-block;
+    text-decoration: none;
+    font-size: 15px;
+    position: relative;
+  text-decoration: none; 
+}
+
+.dias a:before{
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 3px;
+  bottom: 0;
+  left: 0;
+  background-color: #8B2E41;
+  visibility: hidden;
+  -webkit-transform: scaleX(0);
+  transform: scaleX(0);
+  -webkit-transition: all 0.3s ease-in-out 0s;
+  transition: all 0.3s ease-in-out 0s;
+}
+
+.dias a:hover:before {
+  visibility: visible;
+  -webkit-transform: scaleX(1);
+  transform: scaleX(1);
+}
+
+.dias .filtro{
+    color: #8B2E41;
+}
+
+.navbar .efeite .titulo{
+    color:#8B2E41
+}
+
+.noticia-1,
+.noticia-2,
+.noticia-3,
+.noticia-4{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    width: 1260px;
+    margin: 0 auto;
+    padding: 20px 60px;
+    background-color: #000000;
+    border-radius: 10px;
+}
+
+.noticia-2-conteodo{
+    flex: 2;
+    text-align: right;
+    margin-left: 10px;
+}
+
+.foi{
+    color: white;
+    font-size: 20px;
+    margin-left: 90px;
+}
+
+.so-cabeca{
+    height: auto;
+    margin-top: 40px;
+}
+
+.ted-pequeno{
+    color: #8B2E41;
+    padding: 0px 118px;
+    text-decoration: none;
+    font-size: 32px;
+}
+
+.jeffrey-dahmer{
+    color: #8B2E41;
+    padding: 0px 213px;
+    text-decoration: none;
+    font-size: 32px;
+}
+
+.john-wayne-gacy{
+    color: #8B2E41;
+    padding: 0px 50px;
+    text-decoration: none;
+    font-size: 32px;
+}
+
+.donut{
+    max-height: 250px;
+    height: auto;
+    margin-top: 40px;
+}
+
+.imagem-analizada a{
+    padding: 0px 120px;
+}
+
+.subtitulo-analise{
+     color: #8B2E41;
+    font-size: 32px;
+    margin-left: 526px;
+}
+
+.sobre{
+    font-size: 40px;
+    color: #8B2E41;
+    padding: 0px 90px;
+}
+
+.nos{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    width: 1260px;
+    margin: 0 auto;
+    padding: 20px 60px;
+    background-color: #000000;
+    border-radius: 10px;
+}
+
+.container{
+    background-color: #000000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 767px;
+    height: 600px;
+    margin: 60px auto;
+    padding: 20px 60px;
+    border-radius: 10px;
+    flex-direction: column;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centraliza horizontalmente */
+    width: 100%;
+}
+
+.login{
+    width: 642px;
+    height: 25px;
+    padding: 10px;
+    margin: 10px 0;
+    background-color: #1e1e1e;
+    border-radius: 10px;
+    color: white;
+    outline: none;
+    text-decoration: none;
+    font-family: Merriweather;
+    border: none;
+}
+
+.registar{
+    color: white;
+    font-size: 15px;
+    text-align: center;
+}
+
+.registar a{
+    color: #8B2E41;
+    text-decoration: none;
+}
+
+.conta{
+    display: flex;
+    align-items: center;
+}
+
+.container-registar{
+    background-color: #000000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 767px;
+    height: 784px;
+    margin: 60px auto;
+    padding: 20px 60px;
+    border-radius: 10px;
+    flex-direction: column;
+}
+
+.sugestao-titulo{
+    font-size: 40px;
+    color: #8B2E41;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.sugestao-subtitulo{
+    font-size: 30px;
+    color: white;
+    text-align: center;
+    font-weight: bold;
+}
+
+.sugestao-texto{
+    font-size: 20px;
+    color: white;
+    text-align: center;
+    margin-top: -20px;
+}
+
+.obrigado-titulo{
+    font-size: 60px;
+    color: #8B2E41;
+    text-align: center;
+}
+
+.obrigado{
+    padding: 150px 0px;
+}
+
+span{
+    color: #8B2E41;
+}
+
+.sugestao{
+    display: flex;
+    width: 800px;
+    height: 35px;
+    border-radius: 20px;
+    color: white;
+    outline: none;
+    text-decoration: none;
+    font-family: Merriweather;
+    border: none;
+    padding: 10px;
+    margin: 10px 0;
+    background-color: #1e1e1e;
+}
+
+.descricao{
+     display: flex;
+    width: 800px;
+    height: 180px;
+    border-radius: 5px;
+    color: white;
+    outline: none;
+    text-decoration: none;
+    font-family: Merriweather;
+    border: none;
+    padding: 10px;
+    margin: 10px 0;
+    background-color: #1e1e1e;
+}
+
+.sugestao-de-caso{
+    background-color: #000000;
+    display: flex;
+    width: 800px;
+    height: 470px;
+    justify-content: center;
+    align-items: center;
+    margin: 30px auto;
+    padding: 20px 60px;
+    border-radius: 20px;
+    flex-direction: column;
+}
